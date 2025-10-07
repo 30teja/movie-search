@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "id": "tt3896198",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "year": "2017",
+      "poster": "https://image.tmdb.org/t/p/w200/2cv3pExZxAZxxRPj3CT953dNUuS.jpg"
+    },
+    {
+      "id": "tt1285016",
+      "title": "The Social Network",
+      "year": "2010",
+      "poster": "https://image.tmdb.org/t/p/w200/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg"
+    },
+    {
+      "id": "tt4154756",
+      "title": "Avengers: Infinity War",
+      "year": "2018",
+      "poster": "https://image.tmdb.org/t/p/w200/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg"
+    }
+  ]
+}
